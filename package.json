@@ -15,7 +15,9 @@
     "check": "npm run typecheck && npm run lint && npm test",
     "seed:generate": "node scripts/seed.mjs",
     "test:integration": "vitest run tests/worker.test.ts",
-    "lint": "oxlint"
+    "lint": "oxlint",
+    "setup:newsletters": "node scripts/setup-newsletters.mjs",
+    "dev:newsletters": "wrangler dev --local --test-scheduled --ip 127.0.0.1 --port 8788"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.1",
